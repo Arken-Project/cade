@@ -20,7 +20,7 @@
 
 ## Footer
 
-Made by Arken Project with love.
+Made by Arken Project with love. <br>
 <a href="https://github.com/Arken-Project/cade/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=Arken-Project/cade" />
 </a>
