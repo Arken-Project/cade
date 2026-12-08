@@ -5,7 +5,7 @@
 ## Why Cade?
 
 - Cade is a general-purpose protocol. Originally built for files and [Camanche](https://github.com/mayakovskiyy/camanche) project - Cade is not going to limit developers and gives them full control over their project.
-- Cade is a simple and lightweight protocol. Written in Go and uses XML to configure your federation config.
+- Cade is a simple and lightweight protocol. Written in Go and uses JSON to configure your federation config.
 
 ## To-Do list
 
