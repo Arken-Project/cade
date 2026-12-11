@@ -1,0 +1,9 @@
+ {
+   "version": "111226",
+   "protocol": "cade",
+   "domain": "https://node_a.com",
+   "name": "cade instance",
+   "pubkey": "ex_key",
+   "entities": ["node_a.com/hello:get@cade", "node_a.com/post:post@cade", "node_a.com/edit:patch@cade"],
+   "blocked": ["node_b.net", "node_c.sk", "node_d.kr"]
+ }
